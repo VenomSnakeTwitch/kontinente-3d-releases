@@ -1,5 +1,5 @@
 {
-  "version": "0.4.2",
-  "sha256": "cd662f273bad5dbda84ff36191fa281c01456fa001b1e4639da620683901b70b",
-  "notes": "## Gefechtsmeldungen und Musik\n\n- Großansicht zeigt Nachschub, die letzte Gegneraktion und den aufklappbaren Meldungsverlauf.\n- Schieberegler und Plus/Minus für Truppen und Angriffswürfel; ohne Systemtastatur.\n- „World Domination“ von Venom Snake, erstellt mit Suno Pro, ist der Standardtrack für Gefechte. Leise, in Schleife und separat regelbar. Eigene Musikdateien bleiben erhalten."
+  "version": "0.4.3",
+  "sha256": "605e0d362071424bb905ec7593ce225e23d176c7513007f7c348f923d134e504",
+  "notes": "## Musik im Hauptmenü\n\n- „War General“ von Venom Snake, erstellt mit Suno Pro, läuft leise und in einer Schleife im Hauptmenü.\n- Im Gefecht wechselt das Spiel zu „World Domination“ oder zum gewählten eigenen Gefechtstrack.\n- Gemeinsame Musiklautstärke und Stummschaltung, unabhängig von den Soundeffekten."
 }
