@@ -1,5 +1,5 @@
 {
-  "version": "0.5.1",
-  "sha256": "a7500a18a9aee93a5fd9d797b042efb7a4f3b3dd995ff9ec26e68364e797790f",
-  "notes": "## Neue Schauplätze und Kampagnen\n\n- Zwölf neugestaltete DLC-Karten plus Mondschatten und Marsstation. Alte DLC-Fassungen wurden aus dem Katalog entfernt; ihre Spielstände sind mit den neuen Karten nicht kompatibel.\n- Zwei eigenständige Fraktionen, sechs Solo-Missionen mit Briefings, Zug- oder Zeitlimits und lokalen Freischaltungen.\n- Offizielle Start- und Downloadseite: https://kontinente-3d.onrender.com/start\n- Für Windows gibt es ab dieser Version einen Update-Menüpunkt mit ausdrücklicher Bestätigung und Sicherung der alten EXE."
+  "version": "0.5.2",
+  "sha256": "b62d0d3f34912b4371519bc0dadddf737242a6f5534f6ec373fe365a48066d33",
+  "notes": "## Gegnerische Angriffsziele live sehen\n\n- Online zeigt eine pinke Markierung das mögliche Angriffsziel des aktiven Gegners, bevor gewürfelt wird. Die Markierung erscheint auch in der Großansicht.\n- Wechseln, Abwählen und Würfeln nehmen die Vorschau wieder weg. Das Spielprotokoll enthält weiterhin nur ausgeführte Züge.\n- Gemeinsames Update für Android, Browser und Windows."
 }
