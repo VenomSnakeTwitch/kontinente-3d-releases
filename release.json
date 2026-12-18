@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
-  "sha256": "2a2d891dd946c8de3aca8e1e1e459debb922388737b6fcb0b17f12e07659babe",
-  "notes": "## Größere Karte und klare Zugwechsel\n\n- Mehr Kartenfläche, plastisches 3D-Relief und eine eigene Großansicht.\n- Offline gibst du deinen Zug ausdrücklich ab und kannst den Bot beobachten.\n- Soundeffekte beim Würfeln, Erobern, Zugwechsel und Sieg. Über Ton an/aus stummschaltbar.\n- Bestehende Offline-Spielstände und Online-Regeln bleiben kompatibel."
+  "version": "0.3.0",
+  "sha256": "1b10d3463b1f9415002c531d2d690b736d170ddde11c395b879d2f8f19a7263c",
+  "notes": "## Gefechtsmusik\n\n- Eigene Musikdatei auf Android oder im Browser wählen. Die Datei bleibt auf deinem Gerät.\n- Läuft leise in Bot- und Online-Gefechten. Lautstärke und Stummschaltung sind unabhängig von den Soundeffekten.\n- Im öffentlichen Download ist keine Musikdatei enthalten."
 }
