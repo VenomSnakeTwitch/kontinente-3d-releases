@@ -1,5 +1,5 @@
 {
-  "version": "0.5.4",
-  "sha256": "12c58f6a7b463244996472f0c9429f93a9b9ed9c9315c5b5c4b37f1169be8e23",
-  "notes": "## Spiel per QR-Code teilen\n\nUnter Optionen → Spiel teilen findest du einen QR-Code zur Startseite mit den Downloads für Android und Windows. Der Code wird auch offline angezeigt."
+  "version": "0.5.6",
+  "sha256": "31b6da94201ff14371cecf56f389351cc1c742129b165b0ecbb0b8ee76eadd85",
+  "notes": "## Neue Gefechtsmusik\n\n- Zehn neue Stücke ergänzen World Domination im zufälligen Gefechtsmix, ohne direkte Wiederholung.\n- Im Hauptmenü bleibt War General. Unter „Soundtrack anhören“ kannst du alle zwölf mitgelieferten Stücke einzeln abspielen.\n- Die mitgelieferten Stücke funktionieren auch offline."
 }
