@@ -1,5 +1,5 @@
 {
-  "version": "0.4.8",
-  "sha256": "1951707c6076ce46745bf1348ca26d74c9b2237f00eabf7ad29bde8ce10b0eb4",
-  "notes": "## Siegbedingungen und zehn neue Downloadkarten\n\n- Gebietswertung: Wer nach 100 abgeschlossenen Spielerzügen die meisten Gebiete hat, gewinnt. Bei Gleichstand endet die Partie unentschieden.\n- Schlüsselgebiet: Entscheidend ist, wer es nach Zug 100 kontrolliert. Alle Gebiete erobern bleibt ohne Zuglimit.\n- Zehn neue, eigene Downloadkarten: Eispassage, Flussdelta, Vulkanbecken, Sandmeer, Kupferschlucht, Nebelfjorde, Pilzbruch, Windscheren, Sternklippen und Kristallwacht. Die zwei bisherigen Karten bleiben.\n- Gemeinsame Regeln für Android, Browser und Windows-Vorschau. Tastatur- und Xbox-Hinweise für die PC-Oberfläche."
+  "version": "0.4.9",
+  "sha256": "788a12299cd9e9515fcfce701162b54514645bb5c0a83324b1988c3a1b7c384c",
+  "notes": "## Kürzere Partien mit 25 Zügen\n\n- **Gebietswertung:** Wahlweise 25 oder 100 Spielerzüge. Danach gewinnt, wer die meisten Gebiete hat. Bei Gleichstand endet die Partie unentschieden.\n- **Schlüsselgebiet:** Wahlweise 25 oder 100 Spielerzüge. Entscheidend ist, wer am Ende das ausgewählte Gebiet kontrolliert.\n- **Alle Gebiete erobern** bleibt ohne Zuglimit. Die neuen Varianten gibt es offline und online auf Android, im Browser und in der Windows-Vorschau."
 }
