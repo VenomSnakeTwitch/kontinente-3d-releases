@@ -1,5 +1,5 @@
 {
-  "version": "0.4.5",
-  "sha256": "b791fe2a31804856072db95eff047efe83450002bb4dad531bfcfe85f9aef97b",
-  "notes": "## Gerade Karte und klarere Angriffsziele\n\n- Jede Karte startet mittig mit Norden oben, auch Nordamerika. Zentrieren stellt die Standardansicht wieder her; Drehen und Zoomen bleiben möglich.\n- Nach Wahl des Ausgangsgebiets sind gültige Nachbarziele orange und über größere Schilder antippbar.\n- Die Schnellwahl zeigt erreichbare Ziele mit Namen und Truppenstärke, auch im Vollbild."
+  "version": "0.4.6",
+  "sha256": "3f1adfdb512a0164a3fc86f1d12c21c4266e7d5683aa333234d0fff239c01445",
+  "notes": "## Handy-Layout und lesbare Kontinentkarten\n\n- Kompakte Bedienung im Hoch- und Querformat mit größeren Touchflächen.\n- Im Handy-Vollbild bleiben die Zugschaltflächen am Bedienfeld sichtbar. Die Karte rückt neben oder über das Bedienfeld.\n- Überlappungsfreie Truppenzahlen mit Verbindungslinien jetzt auf allen Karten, auch bei flachen Kamerawinkeln."
 }
