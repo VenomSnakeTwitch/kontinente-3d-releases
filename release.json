@@ -1,5 +1,5 @@
 {
-  "version": "0.4.4",
-  "sha256": "ac0fb7bd800f3b9a9478e3ea964a28e256029f3df52cc7090c7d7d7fcae93c0a",
-  "notes": "## Klarere Truppenanzeige auf der Weltkarte\n\n- Truppenstärken schweben als kontrastreiche Zahlenschilder über der Karte.\n- Eine dünne Linie verbindet jedes Schild mit seinem Gebiet. Antippen wählt das Gebiet aus, wenn der aktuelle Zug es erlaubt.\n- Schilder bleiben beim Drehen und Zoomen gleich groß und weichen einander aus."
+  "version": "0.4.5",
+  "sha256": "b791fe2a31804856072db95eff047efe83450002bb4dad531bfcfe85f9aef97b",
+  "notes": "## Gerade Karte und klarere Angriffsziele\n\n- Jede Karte startet mittig mit Norden oben, auch Nordamerika. Zentrieren stellt die Standardansicht wieder her; Drehen und Zoomen bleiben möglich.\n- Nach Wahl des Ausgangsgebiets sind gültige Nachbarziele orange und über größere Schilder antippbar.\n- Die Schnellwahl zeigt erreichbare Ziele mit Namen und Truppenstärke, auch im Vollbild."
 }
