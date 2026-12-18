@@ -1,5 +1,5 @@
 {
-  "version": "0.4.6",
-  "sha256": "3f1adfdb512a0164a3fc86f1d12c21c4266e7d5683aa333234d0fff239c01445",
-  "notes": "## Handy-Layout und lesbare Kontinentkarten\n\n- Kompakte Bedienung im Hoch- und Querformat mit größeren Touchflächen.\n- Im Handy-Vollbild bleiben die Zugschaltflächen am Bedienfeld sichtbar. Die Karte rückt neben oder über das Bedienfeld.\n- Überlappungsfreie Truppenzahlen mit Verbindungslinien jetzt auf allen Karten, auch bei flachen Kamerawinkeln."
+  "version": "0.4.7",
+  "sha256": "3f5eecb43d480f7e26dfb429c1e7066895523e6fa04ab8dd95dc1909c37f6cf7",
+  "notes": "## Karten-Downloads\n\n- Zwei eigene Karten: Inselketten und Grenzfesten, jeweils 20 Gebiete.\n- Karten aus dem Hauptmenü herunterladen; die Android-App speichert sie für Offline-Partien. Auch im Browser für Bot-Partien und Online-Spiele verfügbar.\n- Beim Beitritt zu einem Online-Raum wird eine noch fehlende Karte automatisch geladen.\n- Das verbesserte Handy-Layout und die übersichtlichen Truppenzahlen bleiben enthalten."
 }
