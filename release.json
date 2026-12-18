@@ -1,5 +1,5 @@
 {
-  "version": "0.5.2",
-  "sha256": "b62d0d3f34912b4371519bc0dadddf737242a6f5534f6ec373fe365a48066d33",
-  "notes": "## Gegnerische Angriffsziele live sehen\n\n- Online zeigt eine pinke Markierung das mögliche Angriffsziel des aktiven Gegners, bevor gewürfelt wird. Die Markierung erscheint auch in der Großansicht.\n- Wechseln, Abwählen und Würfeln nehmen die Vorschau wieder weg. Das Spielprotokoll enthält weiterhin nur ausgeführte Züge.\n- Gemeinsames Update für Android, Browser und Windows."
+  "version": "0.5.4",
+  "sha256": "12c58f6a7b463244996472f0c9429f93a9b9ed9c9315c5b5c4b37f1169be8e23",
+  "notes": "## Spiel per QR-Code teilen\n\nUnter Optionen → Spiel teilen findest du einen QR-Code zur Startseite mit den Downloads für Android und Windows. Der Code wird auch offline angezeigt."
 }
