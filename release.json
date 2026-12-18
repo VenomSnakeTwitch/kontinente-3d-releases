@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
-  "sha256": "1b10d3463b1f9415002c531d2d690b736d170ddde11c395b879d2f8f19a7263c",
-  "notes": "## Gefechtsmusik\n\n- Eigene Musikdatei auf Android oder im Browser wählen. Die Datei bleibt auf deinem Gerät.\n- Läuft leise in Bot- und Online-Gefechten. Lautstärke und Stummschaltung sind unabhängig von den Soundeffekten.\n- Im öffentlichen Download ist keine Musikdatei enthalten."
+  "version": "0.4.1",
+  "sha256": "4c6614bd0eb0a66271a12800317ab977ff85e3f77f5b86b86d6c13e51775950b",
+  "notes": "## Holotisch-Update\n\n- Flache 3D-Weltkarte auf einem taktischen Holotisch mit Skybox und 12 anfliegbaren Wahrzeichen.\n- Einklappbare Zugsteuerung in der Großansicht: verstärken, Ziel wählen, würfeln, verlegen und Zug beenden.\n- Dunkelblaues Menü. Spielerfarben vor dem Start frei wählen, offline und online.\n- Gefechtsmusik lässt sich lokal hinzufügen. Der öffentliche Download enthält keine persönliche Musikdatei."
 }
