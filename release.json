@@ -1,5 +1,5 @@
 {
-  "version": "0.4.9",
-  "sha256": "788a12299cd9e9515fcfce701162b54514645bb5c0a83324b1988c3a1b7c384c",
-  "notes": "## Kürzere Partien mit 25 Zügen\n\n- **Gebietswertung:** Wahlweise 25 oder 100 Spielerzüge. Danach gewinnt, wer die meisten Gebiete hat. Bei Gleichstand endet die Partie unentschieden.\n- **Schlüsselgebiet:** Wahlweise 25 oder 100 Spielerzüge. Entscheidend ist, wer am Ende das ausgewählte Gebiet kontrolliert.\n- **Alle Gebiete erobern** bleibt ohne Zuglimit. Die neuen Varianten gibt es offline und online auf Android, im Browser und in der Windows-Vorschau."
+  "version": "0.5.1",
+  "sha256": "a7500a18a9aee93a5fd9d797b042efb7a4f3b3dd995ff9ec26e68364e797790f",
+  "notes": "## Neue Schauplätze und Kampagnen\n\n- Zwölf neugestaltete DLC-Karten plus Mondschatten und Marsstation. Alte DLC-Fassungen wurden aus dem Katalog entfernt; ihre Spielstände sind mit den neuen Karten nicht kompatibel.\n- Zwei eigenständige Fraktionen, sechs Solo-Missionen mit Briefings, Zug- oder Zeitlimits und lokalen Freischaltungen.\n- Offizielle Start- und Downloadseite: https://kontinente-3d.onrender.com/start\n- Für Windows gibt es ab dieser Version einen Update-Menüpunkt mit ausdrücklicher Bestätigung und Sicherung der alten EXE."
 }
