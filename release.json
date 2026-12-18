@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
-  "sha256": "5d8e5afbef990d2e37d01df31adc0b443749d0dbf48a1db91dc8de6ba106658d",
-  "notes": "## Erste spielbare Version\n\n- Drehbarer 3D-Globus mit 42 Gebieten.\n- Sechs Kontinentkarten mit 3D-Länderflächen und Truppen.\n- Offline gegen Bots, lokal zum Weiterreichen und Online-Partien mit Raumcode.\n- Taktisches Menü und Android-Update-Hinweise über GitHub Releases.\n\nFür die Kartenansicht wird WebGL 2 benötigt."
+  "version": "0.2.0",
+  "sha256": "2a2d891dd946c8de3aca8e1e1e459debb922388737b6fcb0b17f12e07659babe",
+  "notes": "## Größere Karte und klare Zugwechsel\n\n- Mehr Kartenfläche, plastisches 3D-Relief und eine eigene Großansicht.\n- Offline gibst du deinen Zug ausdrücklich ab und kannst den Bot beobachten.\n- Soundeffekte beim Würfeln, Erobern, Zugwechsel und Sieg. Über Ton an/aus stummschaltbar.\n- Bestehende Offline-Spielstände und Online-Regeln bleiben kompatibel."
 }
