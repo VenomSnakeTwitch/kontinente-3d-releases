@@ -1,5 +1,5 @@
 {
-  "version": "0.4.3",
-  "sha256": "605e0d362071424bb905ec7593ce225e23d176c7513007f7c348f923d134e504",
-  "notes": "## Musik im Hauptmenü\n\n- „War General“ von Venom Snake, erstellt mit Suno Pro, läuft leise und in einer Schleife im Hauptmenü.\n- Im Gefecht wechselt das Spiel zu „World Domination“ oder zum gewählten eigenen Gefechtstrack.\n- Gemeinsame Musiklautstärke und Stummschaltung, unabhängig von den Soundeffekten."
+  "version": "0.4.4",
+  "sha256": "ac0fb7bd800f3b9a9478e3ea964a28e256029f3df52cc7090c7d7d7fcae93c0a",
+  "notes": "## Klarere Truppenanzeige auf der Weltkarte\n\n- Truppenstärken schweben als kontrastreiche Zahlenschilder über der Karte.\n- Eine dünne Linie verbindet jedes Schild mit seinem Gebiet. Antippen wählt das Gebiet aus, wenn der aktuelle Zug es erlaubt.\n- Schilder bleiben beim Drehen und Zoomen gleich groß und weichen einander aus."
 }
